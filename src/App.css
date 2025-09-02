@@ -1,0 +1,19 @@
+.app-container {
+  padding: 0 40px;         /* Equal padding left + right */
+  max-width: 1300px;       /* Limit content width */
+  margin: 0 auto;          /* Center horizontally */
+  box-sizing: border-box;  /* Prevent overflow issues */
+}
+
+.dashboard-title {
+  background: linear-gradient(90deg, #ff9800, #ff5722); /* Smooth orange gradient */
+  color: #fff;                  /* White text */
+  padding: 18px 25px;
+  border-radius: 12px;          /* Softer rounded edges */
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.6rem;            /* Bigger title */
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+  letter-spacing: 1px;
+}
